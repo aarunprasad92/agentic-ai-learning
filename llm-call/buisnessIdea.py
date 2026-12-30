@@ -12,3 +12,8 @@ if openai_api_key:
     print(f"OpenAI API Key exists and begins {openai_api_key[:8]}")
 else:
     print("OpenAI API Key not set. Please check your .env file.")
+
+
+from openai import OpenAI
+
+openai = OpenAI()
